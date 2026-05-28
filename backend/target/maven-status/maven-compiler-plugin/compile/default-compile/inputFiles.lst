@@ -1,0 +1,13 @@
+D:\Chatbot\backend\src\main\java\com\nexus\ai\config\WebConfig.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\controller\AiController.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\ChatMessageDto.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\ChatRequest.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\ChatResponse.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\CodeRequest.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\CodeResponse.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\ImageRequest.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\dto\ImageResponse.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\exception\GlobalExceptionHandler.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\NexusAiApplication.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\service\AiService.java
+D:\Chatbot\backend\src\main\java\com\nexus\ai\service\GeminiAiService.java

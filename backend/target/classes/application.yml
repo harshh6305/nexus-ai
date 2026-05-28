@@ -1,0 +1,43 @@
+# ============================================================
+#  NexusAI Backend — Application Configuration
+# ============================================================
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: nexus-ai-backend
+
+# ─── Gemini API ──────────────────────────────────────────────
+gemini:
+  api:
+    # Set your API key here or via env variable GEMINI_API_KEY
+    key: ${GEMINI_API_KEY:AIzaSyCJbZ5Gey3ZtnGRw2Angl6m-1pGPOzYc58}
+    # Model to use (gemini-2.0-flash is fast and capable)
+    model: gemini-flash-latest
+    url: https://generativelanguage.googleapis.com/v1beta
+
+# ─── Image Generation (placeholder — swap for your provider) ─
+image:
+  api:
+    # Supported: "placeholder", "vertex-ai", "openai"
+    provider: placeholder
+    # If using OpenAI DALL-E:
+    # openai-key: ${OPENAI_API_KEY:your-openai-key-here}
+
+# ─── CORS Origins ────────────────────────────────────────────
+cors:
+  allowed-origins:
+    - http://localhost:3000
+    - http://localhost:5173
+    - http://127.0.0.1:5173
+
+# ─── Logging ─────────────────────────────────────────────────
+logging:
+  level:
+    root: INFO
+    com.nexus.ai: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %clr(%-5level) %clr(%-30logger{30}){cyan} : %msg%n"
